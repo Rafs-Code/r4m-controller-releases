@@ -1,0 +1,29 @@
+LISENSI PENGGUNAAN R4M CONTROLLER
+
+Hak Cipta © 2026 Rafs-Code. Seluruh hak dilindungi undang-undang.
+
+R4M Controller ("Aplikasi"), termasuk kode sumber, tampilan, ikon, dan dokumentasinya, adalah ciptaan Rafs-Code dan dilindungi Undang-Undang Republik Indonesia Nomor 28 Tahun 2014 tentang Hak Cipta.
+
+1. Izin pakai
+Aplikasi hanya boleh dipasang dan dipakai oleh orang yang menerimanya langsung dari Rafs-Code, atau dari pihak yang diberi izin oleh Rafs-Code. Izin ini bersifat pribadi, tidak eksklusif, dan tidak dapat dialihkan.
+
+2. Larangan
+Tanpa izin tertulis dari Rafs-Code, siapa pun dilarang:
+a. menyalin, mengubah, atau membuat karya turunan dari Aplikasi;
+b. membagikan, menjual, menyewakan, atau mengunggah ulang Aplikasi, termasuk file APK-nya, kepada pihak lain;
+c. membongkar Aplikasi (decompile atau reverse engineering), kecuali sejauh diizinkan undang-undang;
+d. menghapus atau mengubah keterangan hak cipta dan nama pembuat.
+
+3. Kepemilikan
+Lisensi ini hanya memberi izin pakai. Hak cipta atas Aplikasi tetap milik Rafs-Code.
+
+4. Tanpa jaminan
+Aplikasi diberikan "sebagaimana adanya", tanpa jaminan apa pun. Rafs-Code tidak bertanggung jawab atas kerusakan robot, perangkat, atau kerugian lain yang timbul dari pemakaian Aplikasi.
+
+5. Komponen pihak ketiga
+Aplikasi memakai komponen open source (Kotlin, kotlinx.coroutines, AndroidX, dan Jetpack Compose) yang berlisensi Apache License 2.0. Komponen tersebut tetap tunduk pada lisensinya masing-masing.
+
+6. Berakhirnya izin
+Izin pakai berakhir otomatis jika salah satu ketentuan di atas dilanggar.
+
+Untuk izin lain, misalnya pemakaian oleh tim atau sekolah, hubungi Rafs-Code melalui GitHub.
